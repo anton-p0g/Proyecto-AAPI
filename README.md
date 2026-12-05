@@ -98,5 +98,4 @@ uv sync --locked
 | -------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | [`Ojo_en_orbita.ipynb`](Ojo_en_orbita.ipynb)                   | Análisis principal con los apartados A, B, C y D y sus resultados.           |
 | [`01_preparacion_eurosat.ipynb`](01_preparacion_eurosat.ipynb) | Filtrado visual, muestreo geográfico y exportación del subconjunto RGB.      |
-| [`EDA_EUROSAT.ipynb`](EDA_EUROSAT.ipynb)                       | Exploración del conjunto RGB y de sus espacios de color.                     |
-| [`EDA_Multiespectral.ipynb`](EDA_Multiespectral.ipynb)         | Exploración de las bandas de Sentinel-2, incluido el infrarrojo cercano B08. |
+| [`EDA.ipynb`](EDA.ipynb)                                       | Exploración de las bandas de Sentinel-2, incluido el infrarrojo cercano B08. |
