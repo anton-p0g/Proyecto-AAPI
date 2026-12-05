@@ -10,6 +10,8 @@
 Proyecto con EuroSAT RGB y multiespectral para la asignatura Algoritmos y Arquitecturas para Procesado de Imágenes.
 Estudiamos si un algoritmo puede descubrir usos del suelo a partir de imágenes de satélite.
 
+Link a la demo: https://drive.google.com/file/d/1TTpuerM1z3utMk-8GPbTy3o_CAJn9DLp/view
+
 ## El reto
 
 ¿Puede un algoritmo descubrir los usos del suelo a partir de imágenes de satélite? Para responder, comparamos distintas formas de representar cada imagen y estudiamos qué grupos aparecen cuando aplicamos k-means sin usar las etiquetas. Después usamos kNN como referencia supervisada para comprobar hasta qué punto esas mismas representaciones permiten reconocer las clases cuando disponemos de ejemplos etiquetados.
